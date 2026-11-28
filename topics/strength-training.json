@@ -1,0 +1,228 @@
+{
+  "title": "Strength training",
+  "lead": {
+    "text": "Strength training makes muscles work against resistance, such as weights, bands or your body weight. Repeated training that gradually asks for more force can increase strength and muscle size.",
+    "refs": [
+      1,
+      2
+    ]
+  },
+  "facts": [
+    {
+      "label": "Also called",
+      "value": "Resistance training, weight training"
+    },
+    {
+      "label": "Heavier loads linked with",
+      "value": "Greater strength"
+    },
+    {
+      "label": "More weekly sets linked with",
+      "value": "Greater muscle growth"
+    },
+    {
+      "label": "WHO adult guideline",
+      "value": "2 or more days a week"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Key terms",
+      "subsections": [
+        {
+          "heading": "Repetitions and sets",
+          "text": "A repetition is one complete movement, such as one squat. A set is a group of repetitions done together.",
+          "refs": []
+        },
+        {
+          "heading": "One-repetition maximum",
+          "text": "Your one-repetition maximum (1RM) is the most weight you can lift once in an exercise. Training loads are often given as a percentage of it. So 80% of a 100 kg maximum is 80 kg.",
+          "refs": []
+        },
+        {
+          "heading": "Strength, size and power",
+          "text": "Strength is how much force you can produce. Muscle growth, called hypertrophy, is an increase in muscle size. Power means producing force quickly.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "heading": "How it works",
+      "subsections": [
+        {
+          "heading": "Resistance",
+          "text": "Muscles pull against an outside force during each exercise. This force can come from free weights, machines, bands, water or body weight.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Progression",
+          "text": "Training is progressive when the demand for force increases over time. For example, the weight can go up as the exercise gets easier.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Early strength gains",
+          "text": "Much of the strength gained in the first few weeks is thought to come from the nervous system. The nerves get better at switching on and coordinating muscles. So strength can rise before muscles are clearly bigger. Changes in nerves and muscle can overlap.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "heading": "How muscle grows",
+      "subsections": [
+        {
+          "heading": "Overload",
+          "text": "A bigger than usual force on a muscle is called mechanical overload. Studies in humans and rodents examine how this overload makes muscle grow.",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "heading": "Protein building",
+          "text": "Muscle protein building speeds up for a while after exercise. Researchers see this as one of the main processes behind muscle growth.",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "heading": "Cell signals and machinery",
+          "text": "Overload increases signalling by mTORC1, a group of proteins that helps control cell growth. Over repeated training, muscle can also make more ribosomes. Ribosomes are the parts of cells that build proteins.",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "heading": "Added nuclei",
+          "text": "Satellite cells are muscle stem cells. Their numbers can increase with overload, and muscle fibres can gain more nuclei. A nucleus holds the cell's genetic instructions.",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "heading": "Open questions",
+          "text": "Researchers still disagree about some parts of this process. Other processes may support these changes or act separately from them.",
+          "refs": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What changes the results",
+      "subsections": [
+        {
+          "heading": "Training for strength",
+          "text": "Greater strength gains were linked with loads of at least 80% of 1RM. They were also linked with 2 to 3 sets and at least 2 sessions a week. Moving through the full range of the joint helped too. So did doing the exercise early in a session.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Training for muscle size",
+          "text": "Muscle growth was greater with at least 10 sets a week. Extra load while lowering a weight, called eccentric overload, was also linked with greater growth.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Training for power",
+          "text": "Power improved with loads of 30% to 70% of 1RM. Lifting quickly and Olympic-style weightlifting also improved it. A low or moderate amount of work was favoured.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Choices with no consistent effect",
+          "text": "Training until the muscle could not continue did not consistently change results. Equipment type and planned training cycles also showed no consistent effect. This does not prove these choices never matter.",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why people train",
+      "subsections": [
+        {
+          "heading": "Strength and daily movement",
+          "text": "Compared with no exercise, strength training improved strength, muscle size and power. It also improved walking speed, balance and several tests of physical function.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Adult guideline",
+          "text": "The World Health Organization (WHO) advises muscle-strengthening activity on 2 or more days a week. It should use all major muscle groups at moderate or greater effort. This adds health benefits beyond aerobic activity, such as brisk walking.",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "heading": "Older adults",
+          "text": "WHO also advises mixed balance and strength activity on 3 or more days a week from age 65. This activity is part of the weekly total. The aim is to support physical ability and prevent falls.",
+          "refs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Limits of the evidence",
+      "subsections": [
+        {
+          "heading": "Who was studied",
+          "text": "The 2026 American College of Sports Medicine (ACSM) review covered healthy adults. Its training programmes lasted 6 to 52 weeks. The results may not apply to people with diseases or to much longer training.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Study quality",
+          "text": "The ACSM review combined 137 earlier reviews with more than 30,000 participants. The quality of those reviews varied widely. Some results also lacked enough evidence for a conclusion.",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "General guidance",
+          "text": "These findings describe groups of people. They are not a personal training or medical plan.",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "seeAlso": [],
+  "references": [
+    {
+      "name": "McMaster University: ACSM Position Stand on resistance training (2026), abstract",
+      "url": "https://experts.mcmaster.ca/scholarly-works/3873753"
+    },
+    {
+      "name": "American College of Sports Medicine: resistance training Position Stand slides (2026)",
+      "url": "https://acsm.org/wp-content/uploads/2026/03/Pronouncement-ppt-deck_resistance-training-ps.pdf"
+    },
+    {
+      "name": "Penn State: Mechanisms of mechanical overload-induced skeletal muscle hypertrophy (2023), abstract",
+      "url": "https://pure.psu.edu/en/publications/mechanisms-of-mechanical-overload-induced-skeletal-muscle-hypertr/"
+    },
+    {
+      "name": "World Health Organization: Guidelines on physical activity and sedentary behaviour (2020)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK566048/"
+    }
+  ]
+}

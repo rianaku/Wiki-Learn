@@ -1,4 +1,26 @@
 [
-  {"id": "sky-colour", "title": "Sky colour", "subject": "Light", "summary": "Why the daytime sky is blue, sunsets are red and space looks black.", "oldIds": ["why-the-sky-is-blue"]},
-  {"id": "gut-microbiome", "title": "Gut microbiome", "subject": "Human body", "summary": "The microbes in your gut: where they live, what they do and what changes them.", "oldIds": ["how-the-gut-microbiome-works"]}
+  {
+    "id": "sky-colour",
+    "title": "Sky colour",
+    "subject": "Light",
+    "summary": "Why the daytime sky is blue, sunsets are red and space looks black.",
+    "oldIds": [
+      "why-the-sky-is-blue"
+    ]
+  },
+  {
+    "id": "gut-microbiome",
+    "title": "Gut microbiome",
+    "subject": "Human body",
+    "summary": "The microbes in your gut: where they live, what they do and what changes them.",
+    "oldIds": [
+      "how-the-gut-microbiome-works"
+    ]
+  },
+  {
+    "id": "strength-training",
+    "title": "Strength training",
+    "subject": "Human body",
+    "summary": "How and why working against resistance builds strength and muscle."
+  }
 ]
