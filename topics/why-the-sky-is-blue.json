@@ -1,0 +1,19 @@
+{
+  "title": "Why is the sky blue?",
+  "summary": "Air scatters blue light much more than red light.",
+  "how": [
+    { "heading": "Sunlight is a mix", "text": "Sunlight looks white. It contains many colours. Each colour has its own wavelength." },
+    { "heading": "Light hits air", "text": "Air is made of tiny gas molecules. When light hits them, some of it is sent off in new directions. This is called scattering." },
+    { "heading": "Blue scatters more", "text": "Blue light has a shorter wavelength than red light. Air scatters it much more." },
+    { "heading": "It reaches your eyes", "text": "Scattered blue light comes at you from all over the sky. So the sky looks blue." }
+  ],
+  "why": [
+    { "heading": "Why does wavelength matter?", "text": "Air molecules are much smaller than light waves. For particles that small, shorter wavelengths scatter far more strongly. This is called Rayleigh scattering." },
+    { "heading": "Why not violet?", "text": "Violet scatters even more than blue. But sunlight contains less violet, and our eyes are more sensitive to blue." }
+  ],
+  "related": [],
+  "sources": [
+    { "name": "NOAA SciJinks: Why is the sky blue?", "url": "https://scijinks.gov/blue-sky/" },
+    { "name": "Royal Museums Greenwich: Why is the sky blue?", "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue" }
+  ]
+}

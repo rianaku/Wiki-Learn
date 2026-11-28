@@ -1,0 +1,29 @@
+:root{--paper:#f2f5ff;--card:#fff;--ink:#17213f;--blue:#2d4bd8;--mark:#ffd943;--line:#c9d2f2}
+@media (prefers-color-scheme:dark){:root{--paper:#121a33;--card:#1b2547;--ink:#eef1ff;--blue:#9db0ff;--line:#38467a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.2rem/1.6 "Atkinson Hyperlegible",Verdana,sans-serif}
+header,main{max-width:36rem;margin:auto;padding:1rem 1.25rem}
+a{color:var(--blue)}
+header a{font-weight:700;text-decoration:none}
+h1,h2{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.2rem,9vw,3.2rem);margin:.5em 0}
+h2{font-size:1.5rem;margin:0 0 .75rem}
+input{width:100%;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:.5rem;padding:.7rem 1rem}
+.contents{list-style:none;padding:0}
+.contents a{display:block;margin:.8rem 0;padding:1rem 1.2rem;background:var(--card);border-left:.6rem solid var(--mark);border-radius:0 .6rem .6rem 0;color:inherit;text-decoration:none}
+.contents strong{display:block}
+.contents a:hover strong{text-decoration:underline}
+.answer{font-size:1.45rem}
+.answer span{background:linear-gradient(transparent 62%,rgba(255,217,67,.55) 62%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.progress{display:flex;gap:.35rem;margin:2rem 0 1rem}
+.progress i{flex:1;height:.55rem;border-radius:1rem;background:var(--line)}
+.progress i.done{background:var(--blue)}
+.page{background:var(--card);border:2px solid var(--line);border-radius:.8rem;padding:1.4rem;margin-bottom:1rem}
+.page p{margin:0}
+.controls{display:flex;flex-wrap:wrap;gap:.6rem}
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:.5rem;padding:.65rem 1.1rem;border:2px solid var(--ink);background:transparent;color:var(--ink)}
+button.primary{background:var(--mark);border-color:var(--mark);color:#17213f}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+main:focus{outline:none}
+.after{margin-top:2.5rem;font-size:1rem}
