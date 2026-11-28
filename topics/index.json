@@ -1,3 +1,4 @@
 [
-  { "id": "why-the-sky-is-blue", "title": "Why is the sky blue?", "subject": "Light", "summary": "Air scatters blue light much more than red light." }
+  {"id": "why-the-sky-is-blue", "title": "Why is the sky blue?", "subject": "Light", "summary": "Air scatters blue light much more than red light."},
+  {"id": "how-the-gut-microbiome-works", "title": "How does the gut microbiome work?", "subject": "Human body", "summary": "Microbes in your gut use food that reaches them, make substances your body can use, and interact with your immune system."}
 ]
