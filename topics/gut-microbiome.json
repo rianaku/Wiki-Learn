@@ -1,132 +1,133 @@
 {
   "title": "Gut microbiome",
   "lead": {
-    "text": "The gut microbiome is the community of microorganisms in your gut, along with their genes. Gut bacteria use food that reaches them, make substances your body can use and interact with your immune system.",
+    "text": "The gut microbiome is the community of tiny living things and viruses in your digestive tract. Some of these microbes break down food that your small intestine has not digested, which produces substances your body can use.",
     "refs": [
-      4,
-      6
+      1,
+      4
     ]
   },
   "facts": [
     {
-      "label": "Main location of bacteria",
+      "label": "Where most gut bacteria live",
       "value": "Colon"
     },
     {
       "label": "Includes",
-      "value": "Bacteria and other microbes"
+      "value": "Bacteria, viruses, fungi and protozoa"
     },
     {
-      "label": "Bacterial food",
-      "value": "Includes some types of dietary fibre"
+      "label": "Food for many colon bacteria",
+      "value": "Fibre and resistant starch"
     },
     {
-      "label": "Linked body system",
-      "value": "Immune system"
+      "label": "Main short-chain fatty acids",
+      "value": "Acetate, propionate, butyrate"
     }
   ],
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "Key terms and parts",
       "subsections": [
         {
-          "heading": "Definition",
-          "text": "The gut microbiome is the community of microorganisms living in your gut, along with their genes. It includes bacteria and other microbes. This article is mostly about bacteria.",
-          "refs": []
-        },
-        {
-          "heading": "Location",
-          "text": "Nearly all of them are in the colon, also called the large intestine. The stomach and small intestine have far fewer.",
+          "heading": "Microbes",
+          "text": "Microbes are tiny living things, and the term is often used to include viruses. Your gut community includes bacteria, viruses, fungi and single-celled organisms called protozoa.",
           "refs": [
             1
           ]
         },
         {
-          "heading": "Number of bacteria",
-          "text": "A 2016 study estimated about 38 trillion bacteria in the body of a \"reference man\". This is a standard model of an adult man. It is not a count for every person.",
-          "refs": [
-            1
-          ]
-        },
-        {
-          "heading": "Why most are in the colon",
-          "text": "Stomach acid and fast-moving contents limit bacterial growth higher up. The small intestine near the stomach also has low numbers. In the colon, water is absorbed, which concentrates the bacteria.",
-          "refs": [
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Early life",
-      "subsections": [
-        {
-          "heading": "Development",
-          "text": "Large-scale colonisation begins at birth. The community changes quickly in early childhood. It becomes more like an adult community by about age 3.",
+          "heading": "The colon",
+          "text": "The colon is also called the large intestine. Nearly all bacteria counted in one estimate of the human body were there.",
           "refs": [
             2
           ]
         },
         {
-          "heading": "Early influences",
-          "text": "The way a baby is born affects which microbes arrive. Feeding and antibiotics also affect the early community.",
+          "heading": "Number of bacteria",
+          "text": "A 2016 study estimated 38 trillion bacteria in the body of a standard model adult man. This is an estimate, so it is not a count for every person.",
           "refs": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where and when it develops",
+      "subsections": [
+        {
+          "heading": "Why bacteria collect in the colon",
+          "text": "Stomach acid and fast-moving contents limit bacterial growth higher up. In the colon, water is absorbed, so the bacteria become more concentrated.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "From birth to early childhood",
+          "text": "Microbes colonise a baby at birth, meaning they settle and grow. Some exposure may happen earlier. The community becomes more adult-like by about age 3.",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "heading": "Birth, feeding and medicine",
+          "text": "Vaginal and caesarean births expose babies to different microbes. Breast milk and formula favour different groups. Antibiotics can disturb the developing community.",
+          "refs": [
+            1,
             3
           ]
         }
       ]
     },
     {
-      "heading": "Food and fermentation",
+      "heading": "How bacteria use food",
       "subsections": [
         {
-          "heading": "Bacterial food",
-          "text": "Some carbohydrates are not digested by your body. Many of these are types of dietary fibre. When they reach the colon, bacteria can use them.",
+          "heading": "Food reaching the colon",
+          "text": "Your small intestine does not digest some carbohydrates, including fibre and resistant starch. So they can reach the colon and feed bacteria.",
           "refs": [
             4
           ]
         },
         {
           "heading": "Fermentation",
-          "text": "Bacteria break down these carbohydrates without using oxygen. This is called fermentation. It releases substances that other microbes or your body can use.",
+          "text": "Gut microbes break down these carbohydrates without using oxygen. This process, called fermentation, produces substances including short-chain fatty acids.",
           "refs": [
             4
           ]
         },
         {
-          "heading": "Short-chain fatty acids",
-          "text": "Fermentation makes short-chain fatty acids. The three main ones are acetate, propionate and butyrate.",
+          "heading": "Cross-feeding",
+          "text": "One microbe can release a substance that another uses. For example, some bacteria turn another microbe’s products into butyrate. This is called cross-feeding.",
+          "refs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the products do",
+      "subsections": [
+        {
+          "heading": "Fuel and signals",
+          "text": "Acetate, propionate and butyrate are the main short-chain fatty acids. Your body can use them as fuel, and they also send signals that change how cells behave.",
           "refs": [
             4
           ]
         },
         {
-          "heading": "Effects of these acids",
-          "text": "They can be used as fuel. They also act as signals that affect how cells behave. Butyrate helps maintain the gut barrier, the lining that controls what passes from the gut into the body.",
+          "heading": "Butyrate and the gut barrier",
+          "text": "Butyrate is the main fuel for cells lining the colon. It also helps strengthen the gut barrier, which controls what passes from the gut into the body.",
           "refs": [
             4,
             5
           ]
         },
         {
-          "heading": "Cross-feeding",
-          "text": "One microbe can release a substance that another microbe uses. This is called cross-feeding.",
-          "refs": [
-            4
-          ]
-        },
-        {
-          "heading": "Why fibre matters",
-          "text": "Undigested carbohydrates are an important food source for bacteria in the colon. Different food supplies can favour different microbes. This can change what the community makes.",
-          "refs": [
-            4
-          ]
-        },
-        {
           "heading": "Vitamins",
-          "text": "Some gut microbes make vitamin K and certain B vitamins.",
+          "text": "Some gut microbes also help produce vitamin K and certain B vitamins.",
           "refs": [
-            3
+            1
           ]
         }
       ]
@@ -135,22 +136,29 @@
       "heading": "Immunity and protection",
       "subsections": [
         {
-          "heading": "Immune system",
-          "text": "Early gut microbes help the immune system develop. The immune system also affects which microbes can live in the gut. The effect goes in both directions.",
+          "heading": "Immune development",
+          "text": "Mice raised without microbes have underdeveloped gut immune defences. Adding microbes can repair these differences. This shows an effect in mice, but human results may differ.",
           "refs": [
             6
           ]
         },
         {
-          "heading": "Colonisation resistance",
-          "text": "Resident microbes make it harder for harmful microbes to settle and grow. This is called colonisation resistance. It does not block every infection.",
+          "heading": "Control in both directions",
+          "text": "In mouse studies, immune defences also change which microbes grow. For example, antibodies can help stop some bacteria from becoming too numerous.",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "heading": "Resisting harmful microbes",
+          "text": "Established gut microbes can make it harder for harmful microbes to settle or grow. This protection is called colonisation resistance, but it can fail.",
           "refs": [
             7
           ]
         },
         {
-          "heading": "How resistance works",
-          "text": "They use up nutrients and take up places where other microbes could grow. Some make substances that limit other microbes. They also affect immune defences.",
+          "heading": "How the protection works",
+          "text": "Some microbes use up nutrients that harmful ones need. Some release substances that limit them. Microbes can also help activate immune defences.",
           "refs": [
             7
           ]
@@ -158,25 +166,25 @@
       ]
     },
     {
-      "heading": "Changes to the microbiome",
+      "heading": "What can change it",
       "subsections": [
         {
           "heading": "Diet",
-          "text": "In a short-term diet study, changes appeared within about a day of the food reaching the gut. The community returned to its earlier pattern about 2 days after the animal-based diet ended. This does not show how every diet change or long-term diet works.",
+          "text": "In a short study, people ate only plant foods or only animal foods for five days. On animal foods, some bacteria increased, while some plant-fibre users decreased. These diets do not show the effect of every food change.",
           "refs": [
             8
           ]
         },
         {
           "heading": "Antibiotics",
-          "text": "Antibiotics can harm useful bacteria as well as the bacteria causing an infection. This can reduce some groups and let resistant ones increase.",
+          "text": "Broad-spectrum antibiotics act against many kinds of bacteria, so they can disturb resident bacteria too. This can leave room for some harmful or resistant microbes to grow.",
           "refs": [
-            9
+            7
           ]
         },
         {
           "heading": "Recovery after antibiotics",
-          "text": "In a small study of healthy adults, the community was close to its starting mix after about 6 weeks. Some species were still not detected in most people after 180 days. Recovery can differ with the person and the treatment.",
+          "text": "Researchers followed 12 healthy men after four days of three antibiotics. The original team reported a near-return by about six weeks, although some species stayed undetected. A re-analysis found important losses after 180 days. So full recovery was not shown.",
           "refs": [
             9
           ]
@@ -184,39 +192,45 @@
       ]
     },
     {
-      "heading": "Health research",
+      "heading": "Health research and limits",
       "subsections": [
         {
-          "heading": "Gut and brain",
-          "text": "The gut, its microbes and the brain can send signals to each other through nerves, immune activity and chemicals. Much evidence for effects on behaviour comes from animals. Human evidence is more limited.",
+          "heading": "Gut and brain signals",
+          "text": "The gut and brain can send signals through nerves and chemicals. Gut microbes may influence these signals. But much evidence about behaviour comes from animals, and human evidence is limited.",
           "refs": [
             10
           ]
         },
         {
           "heading": "Probiotics",
-          "text": "Probiotics are live microorganisms intended to benefit health. Effects can differ between types, so one result does not apply to all products. Research is still testing which ones help with which conditions, and whether they are safe for each use.",
+          "text": "Probiotics are live microorganisms intended to benefit health. One type may work differently from another, so one result does not apply to every product. Safety also depends on the person, with greater risk for some very ill people and premature babies.",
           "refs": [
             11
           ]
         },
         {
           "heading": "Prebiotics",
-          "text": "Prebiotics are food parts your body does not digest that help certain microbes grow or work. Unlike probiotics, they are not live microbes.",
+          "text": "Prebiotics are food parts you do not digest that help selected microorganisms grow or work. Unlike probiotics, prebiotics are not alive.",
           "refs": [
             11
           ]
         },
         {
-          "heading": "Health and disease",
-          "text": "This article does not use one exact mix as the healthy standard. Studies have linked changes in the microbiome with some diseases. A link alone does not show that the change caused the disease.",
-          "refs": []
+          "heading": "Links and causes",
+          "text": "Some diseases are linked with microbiome changes. But a disease can also change the microbiome, so a link alone does not show which caused which.",
+          "refs": [
+            5
+          ]
         }
       ]
     }
   ],
   "seeAlso": [],
   "references": [
+    {
+      "name": "European Journal of Pediatrics: the gut microbiome around birth",
+      "url": "https://link.springer.com/article/10.1007/s00431-024-05795-x"
+    },
     {
       "name": "Sender and others (2016): numbers of bacteria in the body",
       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
@@ -226,39 +240,35 @@
       "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2014.00427/full"
     },
     {
-      "name": "Springer: the gut microbiome around birth",
-      "url": "https://link.springer.com/article/10.1007/s00431-024-05795-x"
-    },
-    {
       "name": "Nature Metabolism: short-chain fatty acids",
       "url": "https://www.nature.com/articles/s42255-026-01579-9"
     },
     {
-      "name": "Gut Microbes review: short-chain fatty acids and health",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11407412/"
+      "name": "Gut Microbes: short-chain fatty acids and health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11407412/"
     },
     {
-      "name": "Review: gut microbes and immunity",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12641010/"
+      "name": "Frontiers in Immunology: gut microbes and immunity",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1673852/full"
     },
     {
-      "name": "Review: colonisation resistance",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8733563/"
+      "name": "Frontiers in Microbiology: colonisation resistance",
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1417864/full"
     },
     {
       "name": "David and others (2014): diet and the gut microbiome",
-      "url": "https://www.researchgate.net/publication/259321038_Diet_rapidly_and_reproducibly_alters_the_gut_microbiome"
+      "url": "https://www.nature.com/articles/nature12820"
     },
     {
-      "name": "Palleja and others (2018): recovery after antibiotics",
-      "url": "https://www.nature.com/articles/s41564-018-0257-9"
+      "name": "Re-analysis of recovery after antibiotics (arXiv preprint)",
+      "url": "https://arxiv.org/pdf/1906.11546"
     },
     {
       "name": "Journal of Clinical Investigation: gut and brain evidence",
       "url": "https://www.jci.org/articles/view/76304"
     },
     {
-      "name": "NCCIH (US National Institutes of Health): probiotics",
+      "name": "NCCIH: probiotics, usefulness and safety",
       "url": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
     }
   ]

@@ -1,24 +1,24 @@
 {
   "title": "Sky colour",
   "lead": {
-    "text": "The colour of Earth's sky comes from how air scatters sunlight. In the day, air scatters blue light much more than red light, so the clear sky looks blue.",
+    "text": "A clear day sky looks blue mainly because air scatters short wavelengths of sunlight, such as blue, more than long ones, such as red. Scattering means sending light off in new directions.",
     "refs": [
       1,
-      3
+      2
     ]
   },
   "facts": [
     {
-      "label": "Main process",
+      "label": "Main cause of the blue sky",
+      "value": "Air scatters blue light more than red"
+    },
+    {
+      "label": "Name of the process",
       "value": "Rayleigh scattering"
     },
     {
-      "label": "Day sky",
-      "value": "Blue"
-    },
-    {
       "label": "Sunset",
-      "value": "Often red"
+      "value": "Often orange or red"
     },
     {
       "label": "Space",
@@ -27,70 +27,81 @@
   ],
   "sections": [
     {
-      "heading": "Sunlight and air",
+      "heading": "Key terms",
       "subsections": [
         {
           "heading": "Sunlight",
-          "text": "Sunlight looks white. It contains many colours. Each colour has its own wavelength.",
+          "text": "Sunlight looks white, but it contains all the colours of the rainbow. It travels as waves.",
           "refs": [
             1
           ]
         },
         {
-          "heading": "Scattering",
-          "text": "Air is made of tiny gas molecules. When light hits them, some of it is sent off in new directions. This is called scattering.",
-          "refs": [
-            1,
-            3
-          ]
-        },
-        {
-          "heading": "Why air scatters light",
-          "text": "Light is an electromagnetic wave. It makes the charged particles in air molecules vibrate. Vibrating charges give off light in many directions.",
-          "refs": [
-            3
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Blue sky",
-      "subsections": [
-        {
-          "heading": "Blue light",
-          "text": "Blue light has a shorter wavelength than red light. Air scatters it much more.",
-          "refs": [
-            1,
-            3
-          ]
-        },
-        {
-          "heading": "What you see",
-          "text": "Scattered blue light comes at you from all over the sky. So the sky looks blue.",
-          "refs": [
-            1
-          ]
-        },
-        {
-          "heading": "Why blue scatters more",
-          "text": "Blue light has a higher frequency than red light. That means it makes the charges vibrate faster. Faster vibration gives off much more light.",
-          "refs": [
-            3
-          ]
-        },
-        {
-          "heading": "Amount of scattering",
-          "text": "Scattering is proportional to 1 ÷ wavelength⁴. Take blue light at 450 nanometres and red light at 650. The blue light scatters about 4 times as much.",
+          "heading": "Wavelength and frequency",
+          "text": "Wavelength is the distance from one wave peak to the next. Frequency is how many waves pass a point each second. In light, a shorter wavelength means a higher frequency.",
           "refs": [
             4
           ]
         },
         {
-          "heading": "Why the sky is not violet",
-          "text": "Violet scatters even more than blue. But sunlight contains less violet, and our eyes are more sensitive to blue.",
+          "heading": "Colour and wavelength",
+          "text": "Different wavelengths look like different colours. Blue light has a shorter wavelength than red light, so it also has a higher frequency.",
           "refs": [
-            2,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How the sky looks blue",
+      "subsections": [
+        {
+          "heading": "Light meets air",
+          "text": "Air contains tiny gas molecules. When sunlight reaches them, they scatter some of it in many directions.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "Blue spreads across the sky",
+          "text": "Air scatters blue light much more than red. When you look away from the Sun, you see scattered light, so the clear sky looks blue.",
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why blue scatters more",
+      "subsections": [
+        {
+          "heading": "How air scatters light",
+          "text": "Light is an electromagnetic wave, so it makes charged particles in air molecules vibrate. Those vibrating particles then give off light in many directions.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "Effect of frequency",
+          "text": "Blue light makes the particles vibrate faster because it has a higher frequency. Faster vibration gives off much more light, so more blue light is scattered.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "Size of the difference",
+          "text": "This process is called Rayleigh scattering, and it depends strongly on wavelength. At 450 nanometres, blue light scatters about 4.3 times as much as red at 650. A nanometre is one billionth of a metre.",
+          "refs": [
             3
+          ]
+        },
+        {
+          "heading": "Why the sky is not violet",
+          "text": "Violet light scatters even more than blue. But less violet is available in sunlight, and your eyes detect blue better, so the sky looks blue.",
+          "refs": [
+            5
           ]
         }
       ]
@@ -99,18 +110,32 @@
       "heading": "Other sky colours",
       "subsections": [
         {
-          "heading": "Sunsets",
-          "text": "At sunset, sunlight travels through more air. Much of the blue light scatters away before it reaches you. More of the light that remains is red.",
+          "heading": "Paler sky near the horizon",
+          "text": "The sky near the horizon looks paler because that light has passed through more air. More scattering along the way weakens the strong blue colour.",
           "refs": [
-            2,
-            3
+            1
           ]
         },
         {
-          "heading": "Space",
-          "text": "You see light only when it reaches your eyes. In space, there is almost nothing to scatter sunlight toward you. So the sky away from the Sun looks black.",
+          "heading": "Sunsets",
+          "text": "When the Sun is low, its light travels through more air. Much of the blue scatters away before reaching you, so more red and yellow light remains.",
           "refs": [
-            5
+            1
+          ]
+        },
+        {
+          "heading": "Dust and pollution",
+          "text": "Particles such as dust and pollution can also change sunset colours. So air scattering is not the only influence on how a sunset looks.",
+          "refs": [
+            1,
+            6
+          ]
+        },
+        {
+          "heading": "Black sky in space",
+          "text": "You see light only when it reaches your eyes. In space, almost nothing scatters sunlight towards you. So the sky away from the Sun looks black.",
+          "refs": [
+            6
           ]
         }
       ]
@@ -123,16 +148,20 @@
       "url": "https://scijinks.gov/blue-sky/"
     },
     {
-      "name": "Royal Museums Greenwich: Why is the sky blue?",
-      "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
-    },
-    {
       "name": "Scientific American: Why is the sky blue?",
       "url": "https://www.scientificamerican.com/article/why-is-the-sky-blue"
     },
     {
       "name": "The Conversation: Why is the sky blue?",
       "url": "https://theconversation.com/explainer-why-is-the-sky-blue-10821"
+    },
+    {
+      "name": "NASA: Wavelength diagram",
+      "url": "https://science.nasa.gov/asset/hubble/wavelength-diagram/"
+    },
+    {
+      "name": "Royal Museums Greenwich: Why is the sky blue?",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
     },
     {
       "name": "Union University: Blue sky, black space",
