@@ -22,5 +22,11 @@
     "title": "Strength training",
     "subject": "Human body",
     "summary": "How and why working against resistance builds strength and muscle."
+  },
+  {
+    "id": "medieval-ale",
+    "title": "Medieval ale",
+    "subject": "History",
+    "summary": "Strong and weak ale, its food energy, water, and alcohol's effects."
   }
 ]

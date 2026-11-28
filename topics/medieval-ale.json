@@ -1,0 +1,225 @@
+{
+  "title": "Medieval ale",
+  "lead": {
+    "text": "Ale was a drink made by fermenting grain. Records from a medieval English priory show that its brewers made strong and weaker ale.",
+    "refs": [
+      2,
+      8
+    ]
+  },
+  "facts": [
+    {
+      "label": "Made from",
+      "value": "Fermented grain"
+    },
+    {
+      "label": "Norwich Priory grades",
+      "value": "Strong and weaker ale"
+    },
+    {
+      "label": "Water",
+      "value": "People drank it too"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Key terms",
+      "subsections": [
+        {
+          "heading": "Ale and beer",
+          "text": "In the 1500s, ale technically meant a grain drink without hops. Beer meant the drink with hops, a plant used in brewing. People often used the two words interchangeably.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "heading": "Mashing and fermentation",
+          "text": "Brewers soak malt, which is prepared grain, in hot water. This helps turn starch into sugar. During fermentation, yeast turns sugar into alcohol and carbon dioxide gas.",
+          "refs": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Strong and weak ale",
+      "subsections": [
+        {
+          "heading": "Two grades at Norwich",
+          "text": "At Norwich Cathedral Priory in medieval England, brewers made two grades of ale. Monks and guests received strong ale. Servants and other workers outside the monk community received weaker ale.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "What changes strength",
+          "text": "A study of 1500s brewing says the amount of water strongly controls strength. Stronger beer also used more malt. More malt in each amount of liquid makes a stronger drink.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "heading": "Three later groups",
+          "text": "Historians generally find three main groups of beer in later records: strong, ordinary and small. The groups overlapped, and their names changed over time.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "heading": "Exact strength is uncertain",
+          "text": "The sources below give no measured alcohol level for medieval ale. Even detailed accounts from the 1500s can leave out how much water was used. This makes old strength hard to calculate.",
+          "refs": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ale as food",
+      "subsections": [
+        {
+          "heading": "Energy in Norwich ale",
+          "text": "Historian Philip Slavin estimated that a gallon of the priory's strong ale held about 3,360 kilocalories. He argued that one monk drank no more than about 1,280 kilocalories of it. These are calculations from records, not laboratory measurements. They come here from a review of his book.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "Harvest workers",
+          "text": "On some English manors, harvest workers received fairly little ale in the 1200s. Two centuries later, ale and meat made up much of their provided food.",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "heading": "Modern recreation",
+          "text": "Researchers recreated beer using an Irish recipe from 1574. Two of three batches had alcohol levels near a modern English cask ale. Their calories were similar to a modern lager. Alcohol supplied most calories. This later hopped beer does not show medieval ale strength.",
+          "refs": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ale and water",
+      "subsections": [
+        {
+          "heading": "People drank water",
+          "text": "Medieval people drank water from good sources. Towns also spent money supplying it. Good water was described as clear, with no smell or taste.",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "heading": "Why choose ale",
+          "text": "Many people preferred the taste of ale or wine to water. Some water was unsafe, including water from marshes. But the idea that people avoided all water is false.",
+          "refs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Effects on the body",
+      "subsections": [
+        {
+          "heading": "Slower brain activity",
+          "text": "Alcohol is a depressant, which means it slows brain activity. This can change thinking, feeling, movement, balance and judgment. Here, depressant does not simply mean something that causes sadness.",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "heading": "Sleep",
+          "text": "Alcohol can cause sleepiness at first. Later, it can disrupt sleep and cause waking during the night.",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "heading": "Pain",
+          "text": "Modern experiments found that alcohol reduced short-term pain in healthy adults. This was measured at about 0.08% alcohol in the blood. Larger amounts reduced pain more. These tests did not study medieval ale or long-term pain.",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "heading": "Risks",
+          "text": "Ongoing pain relief would need more alcohol than most safe-drinking guidelines allow. Heavy or fast drinking can cause injury or poisoning. Mixing it with opioids or sleep medicines can dangerously slow breathing.",
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Medieval pain treatment",
+      "subsections": [
+        {
+          "heading": "Alcohol before treatment",
+          "text": "Historically, alcohol was often used to make patients intoxicated before treatment. It was also used to carry other drug ingredients. This evidence does not show that ordinary ale was a standard painkiller.",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "heading": "Dwale",
+          "text": "Dwale was an English sedative drink based on alcohol. Its ingredients included opium and poisonous plants such as hemlock. A sedative causes calm or sleep. These mixtures could easily poison someone.",
+          "refs": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Limits of the evidence",
+      "subsections": [
+        {
+          "heading": "Places and dates",
+          "text": "Records come from particular households, workers and places. They cannot show what everyone drank across medieval Europe. Evidence from the 1500s also may not apply to earlier centuries.",
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "seeAlso": [],
+  "references": [
+    {
+      "name": "Flavin and others, The Historical Journal: Understanding Early Modern Beer (2023)",
+      "url": "https://www.cambridge.org/core/journals/historical-journal/article/understanding-early-modern-beer-an-interdisciplinary-casestudy/76C118F73B8D35FED9E5B69CB3E966FB"
+    },
+    {
+      "name": "The Medieval Review: review of Philip Slavin, Bread and Ale for the Brethren (2014)",
+      "url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/18695/24808"
+    },
+    {
+      "name": "Christopher Dyer: Changes in Diet in the Late Middle Ages (1988), abstract",
+      "url": "https://www.medievalists.net/?p=11461"
+    },
+    {
+      "name": "Medievalists.net: Did medieval people drink water?",
+      "url": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/"
+    },
+    {
+      "name": "Alaska Department of Health: Alcohol",
+      "url": "https://health.alaska.gov/en/education/next-move/get-the-facts/alcohol/"
+    },
+    {
+      "name": "International Association for the Study of Pain: Is alcohol effective as a painkiller?",
+      "url": "https://www.iasp-pain.org/publications/relief-news/article/alcohol-pain-relief/"
+    },
+    {
+      "name": "Science Museum: The art of anaesthesia",
+      "url": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/art-anaesthesia"
+    },
+    {
+      "name": "NC State University: interview on the science of brewing",
+      "url": "https://news.ncsu.edu/?p=314971"
+    }
+  ]
+}
