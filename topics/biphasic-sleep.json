@@ -1,0 +1,228 @@
+{
+  "title": "Biphasic and polyphasic sleep",
+  "lead": {
+    "text": "Biphasic sleep has two sleep periods. In preindustrial Europe, one common form was two night sleeps with time awake between them. Studies show that sleep patterns differ between groups, so one pattern does not describe all humans.",
+    "refs": [
+      1,
+      3,
+      4
+    ]
+  },
+  "facts": [
+    {
+      "label": "Two night sleeps",
+      "value": "First sleep and second sleep"
+    },
+    {
+      "label": "Time between",
+      "value": "An hour or more in historical accounts"
+    },
+    {
+      "label": "Found in every group studied",
+      "value": "No"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Key terms",
+      "subsections": [
+        {
+          "heading": "Segmented sleep",
+          "text": "Segmented sleep is night sleep split by a long period of being awake. In Europe's two-part form, the parts were called first and second sleep.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "heading": "Polyphasic sleep",
+          "text": "In the health review used here, polyphasic sleep means several short sleeps across 24 hours. It does not include ordinary nap or siesta schedules.",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "heading": "Chronotype",
+          "text": "Chronotype is a person's natural timing for sleep and waking. Chronotypes can differ with age.",
+          "refs": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two sleeps in history",
+      "subsections": [
+        {
+          "heading": "The pattern",
+          "text": "Historian Roger Ekirch concluded that two night sleeps were common before industrial times. His account describes a wake period of an hour or more after midnight.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "heading": "Time awake",
+          "text": "Some people did chores or cared for sick children. Others stayed in bed to pray or think about dreams. Historical writing also mentions sex after first sleep.",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "heading": "Why it declined",
+          "text": "Ekirch links the change mainly to artificial light and industrial demands for efficiency. During the 1800s, one continuous sleep became widely seen as normal.",
+          "refs": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Long-night experiment",
+      "subsections": [
+        {
+          "heading": "What researchers changed",
+          "text": "Researcher Thomas Wehr gave volunteers 14 hours of darkness each day for four weeks. The sleep of the volunteers often split into two periods. This long darkness was an experimental condition.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "Body signals",
+          "text": "During the wake period, prolactin, a hormone, was higher. Cortisol, a hormone involved in the stress response, was relatively low. Wehr described a calm state similar to meditation.",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "heading": "What this does not show",
+          "text": "The report links these hormones to calm. Measuring them together does not prove they caused it. The report does not describe a nesting feeling. This experiment cannot show how everyone naturally sleeps.",
+          "refs": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Groups without modern lighting",
+      "subsections": [
+        {
+          "heading": "No long break in three groups",
+          "text": "A study measured sleep in groups in Tanzania, Namibia and Bolivia. Their sleep was not broken by long wake periods. Sleep usually began a few hours after sunset.",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "heading": "Two night parts in Madagascar",
+          "text": "A farming group in Madagascar without electricity showed two-part night activity. Daytime naps were also common.",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "heading": "Timing can vary",
+          "text": "A Hadza study in Tanzania did not find the same two-part night pattern. Many people napped during the day. Researchers proposed that flexible timing is an important feature of human sleep.",
+          "refs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Chronotypes and group safety",
+      "subsections": [
+        {
+          "heading": "Different wake times",
+          "text": "In a 20-day Hadza study, everyone was asleep together for only 18 minutes in total. Different chronotypes helped create times when some people slept while others were awake or sleeping lightly.",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "heading": "Guard idea",
+          "text": "Researchers proposed that these differences could help a group watch for danger. This is called the sentinel hypothesis. A hypothesis is an explanation that can be tested. The study did not prove that this explains two night sleeps.",
+          "refs": [
+            5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Short polyphasic schedules",
+      "subsections": [
+        {
+          "heading": "Health evidence",
+          "text": "An expert review found no evidence that polyphasic schedules provide benefits. The panel linked these schedules and their lost sleep with worse health and performance. This excludes nap and siesta schedules.",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "heading": "Not the same as two night sleeps",
+          "text": "The review studied schedules with several short sleeps. Its summary gives no separate finding about two night sleeps with enough total sleep.",
+          "refs": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Waking at night",
+      "subsections": [
+        {
+          "heading": "When sleep does not return",
+          "text": "MedlinePlus advises getting up after lying awake for about 15 minutes. Quiet activity, such as reading, can fill the time. Return to bed when sleepy.",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "heading": "Clocks and devices",
+          "text": "Watching the clock can cause stress. MedlinePlus advises hiding the clock and putting devices away. Silencing devices can also reduce reminders about work and tasks.",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "heading": "When to seek help",
+          "text": "History does not show that every case of night waking is harmless. MedlinePlus advises contacting a health care provider if lost sleep affects daily activities.",
+          "refs": [
+            6,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "seeAlso": [],
+  "references": [
+    {
+      "name": "A. Roger Ekirch, Harper's Magazine: Segmented Sleep (2013)",
+      "url": "https://harpers.org/archive/2013/08/segmented-sleep/"
+    },
+    {
+      "name": "Tedium: history of segmented sleep, reporting Wehr's experiment",
+      "url": "https://tedium.co/2020/10/30/segmented-sleep-history/"
+    },
+    {
+      "name": "Yetish and others: Natural Sleep in Three Pre-Industrial Societies (2015), abstract",
+      "url": "https://digitalcommons.chapman.edu/esi_pubs/213/"
+    },
+    {
+      "name": "Samson and others: flexible sleep-wake patterns in hunter-gatherers",
+      "url": "https://www.utm.utoronto.ca/shel/media/74/download?inline="
+    },
+    {
+      "name": "Samson and others: Chronotype Variation and Sentinel-like Behaviour (2017), abstract",
+      "url": "https://oasis.library.unlv.edu/anthro_fac_articles/375"
+    },
+    {
+      "name": "MedlinePlus: Changing your sleep habits",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000853.htm"
+    },
+    {
+      "name": "National Sleep Foundation panel: polyphasic sleep review (2021), abstract",
+      "url": "https://www.ndcn.ox.ac.uk/publications/1171137"
+    }
+  ]
+}
